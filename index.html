@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shadow Reliquary</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-wrap" aria-label="Shadow Reliquary">
+        <canvas id="game" width="1280" height="720"></canvas>
+        <div class="hud top">
+          <div class="brand">
+            <span class="mark"></span>
+            <div>
+              <strong>Shadow Reliquary</strong>
+              <small>Act I · The Ash Chapel</small>
+            </div>
+          </div>
+          <div class="stats">
+            <span id="level">Lv 1</span>
+            <span id="gold">0 gold</span>
+            <span id="kills">0 slain</span>
+          </div>
+        </div>
+        <div class="hud bottom">
+          <div class="orb health"><span id="hpText">120 / 120</span></div>
+          <div class="bar-stack">
+            <div class="bar xp"><i id="xpBar"></i></div>
+            <div class="skills">
+              <button id="skillBasic" title="挥砍：鼠标左键 / 空格">L</button>
+              <button id="skillDash" title="暗影突进：右键 / Shift">R</button>
+              <button id="skillNova" title="血焰新星：E">E</button>
+            </div>
+          </div>
+          <div class="orb mana"><span id="mpText">60 / 60</span></div>
+        </div>
+        <div id="toast" class="toast"></div>
+        <div id="intro" class="panel">
+          <h1>Shadow Reliquary</h1>
+          <p>在废弃礼拜堂里活下去，收集遗物，越打越强。</p>
+          <div class="keys">
+            <span>WASD 移动</span>
+            <span>鼠标瞄准</span>
+            <span>左键/空格攻击</span>
+            <span>右键/Shift 突进</span>
+            <span>E 新星</span>
+          </div>
+          <button id="start">开始狩猎</button>
+        </div>
+        <div id="death" class="panel hidden">
+          <h1>你倒下了</h1>
+          <p id="deathStats"></p>
+          <button id="restart">再来一局</button>
+        </div>
+      </section>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
